@@ -8,7 +8,7 @@
 
 ## 🧠 About Me
 
-* 🎓 6th Semester B.Tech CSE (Computer Networks)
+* 🎓 7th Semester B.Tech CSE (Computer Networks)
 * 🔐 Passionate about Network Security & Cybersecurity
 * 🧠 Exploring AI, Automation & Secure Systems
 * 🚀 Working on startup ideas & real-world tech projects
